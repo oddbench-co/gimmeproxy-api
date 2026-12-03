@@ -4,7 +4,7 @@
     "title": "gimmeproxy API",
     "version": "2.0.0",
     "summary": "Free rotating proxy API: one random, verified public proxy per request.",
-    "description": "One GET returns one random public proxy that carried a real HTTPS request within the last 60 minutes. Every call draws again from the verified pool, which is the rotation; a later call can return the same proxy. 240 requests per IP per day need no key. The proxies are public open proxies: shared, sometimes slow, and able to go offline at any time. gimmeproxy hands out addresses and does not carry your traffic.",
+    "description": "One GET returns one random public proxy that carried a real HTTPS request within the last 60 minutes. Every call draws again from the verified pool, which is the rotation; a later call can return the same proxy. 50 requests per IP per day need no key. The proxies are public open proxies: shared, sometimes slow, and able to go offline at any time. gimmeproxy hands out addresses and does not carry your traffic.",
     "termsOfService": "https://gimmeproxy.com/terms",
     "contact": { "name": "gimmeproxy support", "url": "https://gimmeproxy.com/contact" }
   },

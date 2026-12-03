@@ -1,6 +1,6 @@
 # gimmeproxy API: free rotating proxy API
 
-[gimmeproxy.com](https://gimmeproxy.com/) returns one random, verified public proxy per request. No account and no key for 240 requests per IP per day.
+[gimmeproxy.com](https://gimmeproxy.com/) returns one random, verified public proxy per request. No account and no key for 50 requests per IP per day.
 
 ```sh
 curl 'https://gimmeproxy.com/api/getProxy?curl=true'
@@ -61,7 +61,7 @@ When nothing matches, the answer is HTTP 200 with `{"error":"no more proxies lef
 
 ## Limits
 
-- 240 requests per IP per day without a key. `Rate-Limit-Remaining` and `Rate-Limit-Reset` in the response say what is left.
+- 50 requests per IP per day without a key. `Rate-Limit-Remaining` and `Rate-Limit-Reset` in the response say what is left.
 - Past the limit the API answers `429`.
 - [Paid keys](https://gimmeproxy.com/pricing) raise the limit.
 
